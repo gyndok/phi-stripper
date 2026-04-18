@@ -1,24 +1,23 @@
 import { Category } from "../types";
+import { ssnRule } from "./ssn";
+import { mrnRule } from "./mrn";
+import { accountRule } from "./account";
+import { faxRule } from "./fax";
+import { phoneRule } from "./phone";
+import { emailRule } from "./email";
+import { urlRule } from "./url";
+import { ipRule } from "./ip";
+import { zipRule } from "./zip";
+import { dateRule } from "./date";
+import { addressRule } from "./address";
 
 export interface Rule {
-  /** Human-readable name, used in diagnostics. */
   name: string;
-  /** Category tag for the marker. */
   category: Category;
-  /**
-   * A function, not a literal, so each call to the rule returns a fresh
-   * RegExp with `lastIndex = 0`. Must use the `g` flag.
-   */
   regex: () => RegExp;
-  /**
-   * Optional post-match filter. Return false to reject a candidate match,
-   * used to prune false positives that a pure regex cannot exclude.
-   */
   accept?: (match: RegExpExecArray, fullText: string) => boolean;
 }
 
-// Order matters: more specific rules run first so they claim characters
-// before a broader rule would.
 export const RULE_ORDER: Category[] = [
   "SSN",
   "MRN",
@@ -31,4 +30,18 @@ export const RULE_ORDER: Category[] = [
   "ZIP",
   "DATE",
   "ADDRESS",
+];
+
+export const RULES: Rule[] = [
+  ssnRule,
+  mrnRule,
+  accountRule,
+  faxRule,
+  phoneRule,
+  emailRule,
+  urlRule,
+  ipRule,
+  zipRule,
+  dateRule,
+  addressRule,
 ];
