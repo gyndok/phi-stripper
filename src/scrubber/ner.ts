@@ -16,6 +16,7 @@
  */
 
 import { makeMarker, MARKER_RE } from "./markers";
+import { CLINICAL_STOPWORDS } from "./clinicalStopwords";
 import winkNLP from "wink-nlp";
 import model from "wink-eng-lite-web-model";
 
@@ -139,7 +140,8 @@ export function nerPass(input: string): string {
   // Mask existing markers so their contents don't get re-tagged.
   const masked = input.replace(MARKER_RE, (m) => "\0".repeat(m.length));
 
-  const spans = extractPropnSpans(masked, wink);
+  const allSpans = extractPropnSpans(masked, wink);
+  const spans = allSpans.filter((s) => shouldKeepSpan(s, input));
   if (spans.length === 0) return input;
 
   // Apply substitutions right-to-left to preserve character offsets.
@@ -151,4 +153,45 @@ export function nerPass(input: string): string {
   }
 
   return result;
+}
+
+/**
+ * Reject false positives from the POS-tag-based NER approach.
+ *
+ * The wink-eng-lite-web-model POS tagger flags every capitalized word as a
+ * proper noun, including section headers, lab names, medications, and
+ * clinical abbreviations. These filters remove the common false positives
+ * while keeping actual names (which are usually multi-word, mixed case, and
+ * not followed by a colon).
+ */
+function shouldKeepSpan(
+  span: DetectedSpan,
+  fullText: string,
+): boolean {
+  const { raw, end } = span;
+
+  // Label filter: "Patient: Jane Doe" — "Patient" is a label, not a name.
+  // Check the first non-space character after the span.
+  let i = end;
+  while (i < fullText.length && (fullText[i] === " " || fullText[i] === "\t")) {
+    i++;
+  }
+  if (fullText[i] === ":") return false;
+
+  const tokens = raw.trim().split(/\s+/);
+
+  // All-caps filter: every token is uppercase letters only (at least 2 letters).
+  // Catches abbreviations like BP, MRN, SSN, HEENT and headers like
+  // "HISTORY AND PHYSICAL". Does NOT catch names that happen to be typed
+  // in caps — that's a rare case in clinical notes.
+  if (tokens.every((t) => /^[A-Z]{2,}$/.test(t))) return false;
+
+  // Clinical stopword filter: reject single-token spans whose lowercase form
+  // is a known clinical term.
+  if (tokens.length === 1) {
+    const lower = tokens[0].toLowerCase().replace(/[^a-z0-9]/g, "");
+    if (CLINICAL_STOPWORDS.has(lower)) return false;
+  }
+
+  return true;
 }
