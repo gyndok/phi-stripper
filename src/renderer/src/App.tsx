@@ -1,35 +1,65 @@
-import Versions from './components/Versions'
-import electronLogo from './assets/electron.svg'
+import { useEffect, useMemo, useRef, useState } from "react";
+import { scrub, emptyStats } from "../../scrubber";
+import { InputPane } from "./components/InputPane";
+import { OutputPane } from "./components/OutputPane";
+import { Toolbar } from "./components/Toolbar";
+import "./App.css";
 
-function App(): React.JSX.Element {
-  const ipcHandle = (): void => window.electron.ipcRenderer.send('ping')
+export default function App(): React.JSX.Element {
+  const [input, setInput] = useState("");
+  const [output, setOutput] = useState("");
+  const [stats, setStats] = useState(() => emptyStats());
+  const timer = useRef<number | null>(null);
+
+  function runScrub(text: string) {
+    const r = scrub(text);
+    setOutput(r.cleanText);
+    setStats(r.stats);
+  }
+
+  useEffect(() => {
+    if (timer.current) window.clearTimeout(timer.current);
+    timer.current = window.setTimeout(() => runScrub(input), 300);
+    return () => {
+      if (timer.current) window.clearTimeout(timer.current);
+    };
+  }, [input]);
+
+  function handleClear() {
+    setInput("");
+    setOutput("");
+    setStats(emptyStats());
+  }
+
+  function handleScrubNow() {
+    runScrub(input);
+  }
+
+  // ⌘K / Ctrl-K to clear
+  useEffect(() => {
+    function onKey(e: KeyboardEvent) {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        handleClear();
+      }
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+
+  const footer = useMemo(
+    () => "Automated scrubbing. Review output before sharing.",
+    [],
+  );
 
   return (
-    <>
-      <img alt="logo" className="logo" src={electronLogo} />
-      <div className="creator">Powered by electron-vite</div>
-      <div className="text">
-        Build an Electron app with <span className="react">React</span>
-        &nbsp;and <span className="ts">TypeScript</span>
+    <div className="app">
+      <Toolbar stats={stats} onScrub={handleScrubNow} onClear={handleClear} />
+      <div className="panes">
+        <InputPane value={input} onChange={setInput} />
+        <OutputPane value={output} />
       </div>
-      <p className="tip">
-        Please try pressing <code>F12</code> to open the devTool
-      </p>
-      <div className="actions">
-        <div className="action">
-          <a href="https://electron-vite.org/" target="_blank" rel="noreferrer">
-            Documentation
-          </a>
-        </div>
-        <div className="action">
-          <a target="_blank" rel="noreferrer" onClick={ipcHandle}>
-            Send IPC
-          </a>
-        </div>
-      </div>
-      <Versions></Versions>
-    </>
-  )
+      <div className="footer">{footer}</div>
+    </div>
+  );
 }
-
-export default App
