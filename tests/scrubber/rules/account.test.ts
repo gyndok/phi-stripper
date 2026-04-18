@@ -12,6 +12,9 @@ describe("accountRule", () => {
   it("matches 'Acct: 987654321'", () => {
     expect(m("Acct: 987654321")).toEqual(["Acct: 987654321"]);
   });
+  it("matches 'Account #: 700294518' with both colon and hash", () => {
+    expect(m("Account #: 700294518")).toEqual(["Account #: 700294518"]);
+  });
   it("ignores plain numbers", () => {
     expect(m("count is 123456")).toEqual([]);
   });

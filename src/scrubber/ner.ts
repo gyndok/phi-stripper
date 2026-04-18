@@ -16,9 +16,13 @@
  */
 
 import { makeMarker, MARKER_RE } from "./markers";
+import winkNLP from "wink-nlp";
+import model from "wink-eng-lite-web-model";
 
 // ---------------------------------------------------------------------------
 // Lazy singleton – wink-nlp is heavy; load once and cache.
+// Uses static ESM imports so Vite can bundle them into the renderer.
+// `require` is unavailable in the sandboxed renderer.
 // ---------------------------------------------------------------------------
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -32,10 +36,6 @@ function getWink(): WinkMethods | null {
   if (loadAttempted) return loadFailed ? null : winkInstance;
   loadAttempted = true;
   try {
-    // eslint-disable-next-line @typescript-eslint/no-require-imports
-    const winkNLP = require("wink-nlp");
-    // eslint-disable-next-line @typescript-eslint/no-require-imports
-    const model = require("wink-eng-lite-web-model");
     winkInstance = winkNLP(model);
     return winkInstance;
   } catch {
