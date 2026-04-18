@@ -180,16 +180,23 @@ function shouldKeepSpan(
 
   const tokens = raw.trim().split(/\s+/);
 
-  // All-caps filter: every token is uppercase letters only (at least 2 letters).
-  // Catches abbreviations like BP, MRN, SSN, HEENT and headers like
-  // "HISTORY AND PHYSICAL". Does NOT catch names that happen to be typed
-  // in caps — that's a rare case in clinical notes.
-  if (tokens.every((t) => /^[A-Z]{2,}$/.test(t))) return false;
+  // All-caps filter: every token is uppercase letters only (any length).
+  // Catches single-letter units (C, K, L, O, U), 2-letter abbreviations
+  // (BP, HR, RR, CT, MI, AM, PM), and full-caps headers like
+  // "HISTORY AND PHYSICAL". Names typed in caps are rare in clinical notes.
+  if (tokens.every((t) => /^[A-Z]+$/.test(t))) return false;
 
-  // Clinical stopword filter: reject single-token spans whose lowercase form
-  // is a known clinical term.
+  // Single-token rejects:
   if (tokens.length === 1) {
-    const lower = tokens[0].toLowerCase().replace(/[^a-z0-9]/g, "");
+    const token = tokens[0];
+
+    // Length filter: a single-token name must be at least 3 characters.
+    // Catches mixed-case abbreviations like "Cr", "Na", "Dr", "MD".
+    // Real names are generally 3+ chars.
+    if (token.replace(/[^A-Za-z]/g, "").length < 3) return false;
+
+    // Clinical stopword filter.
+    const lower = token.toLowerCase().replace(/[^a-z0-9]/g, "");
     if (CLINICAL_STOPWORDS.has(lower)) return false;
   }
 
