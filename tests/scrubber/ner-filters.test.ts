@@ -39,6 +39,18 @@ describe("NER false-positive filters", () => {
     expect(out).toContain("{{NAME:Jane Smith}}");
   });
 
+  it("rejects multi-token runs where every token is stopword or abbreviation", () => {
+    const out = nerPass("Recheck BMP in 12 hours. Repeat BMP at 18:00.");
+    expect(out).not.toMatch(/\{\{NAME:Recheck BMP\}\}/);
+    expect(out).not.toMatch(/\{\{NAME:Repeat BMP\}\}/);
+  });
+
+  it("rejects heart sound abbreviations", () => {
+    const out = nerPass("Cardiac: S1 S2 regular, S3 gallop.");
+    expect(out).not.toMatch(/\{\{NAME:S1 S2\}\}/);
+    expect(out).not.toMatch(/\{\{NAME:S3\}\}/);
+  });
+
   it("still tags organization-style multi-word proper nouns", () => {
     const out = nerPass("Seen at Memorial Hermann Hospital today.");
     // The POS tagger may not mark every org word as PROPN; accept either

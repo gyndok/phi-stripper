@@ -180,25 +180,23 @@ function shouldKeepSpan(
 
   const tokens = raw.trim().split(/\s+/);
 
-  // All-caps filter: every token is uppercase letters only (any length).
-  // Catches single-letter units (C, K, L, O, U), 2-letter abbreviations
-  // (BP, HR, RR, CT, MI, AM, PM), and full-caps headers like
-  // "HISTORY AND PHYSICAL". Names typed in caps are rare in clinical notes.
-  if (tokens.every((t) => /^[A-Z]+$/.test(t))) return false;
+  // Per-token classification — is this token "not name-like"?
+  const isNonName = (t: string): boolean => {
+    // All-caps token of any length (single letters, 2-letter abbrevs,
+    // full-caps headers). Catches C, K, L, O, BP, HR, BMP, HEENT, etc.
+    if (/^[A-Z]+$/.test(t)) return true;
+    // Short mixed-case tokens are abbreviations, not names: Cr, Na, Dr, MD
+    if (t.replace(/[^A-Za-z]/g, "").length < 3) return true;
+    // Clinical stopword lookup
+    const lower = t.toLowerCase().replace(/[^a-z0-9]/g, "");
+    if (CLINICAL_STOPWORDS.has(lower)) return true;
+    return false;
+  };
 
-  // Single-token rejects:
-  if (tokens.length === 1) {
-    const token = tokens[0];
-
-    // Length filter: a single-token name must be at least 3 characters.
-    // Catches mixed-case abbreviations like "Cr", "Na", "Dr", "MD".
-    // Real names are generally 3+ chars.
-    if (token.replace(/[^A-Za-z]/g, "").length < 3) return false;
-
-    // Clinical stopword filter.
-    const lower = token.toLowerCase().replace(/[^a-z0-9]/g, "");
-    if (CLINICAL_STOPWORDS.has(lower)) return false;
-  }
+  // If every token is non-name-like, reject the whole span. This catches:
+  //   "S1 S2", "Chest X-ray AP", "Recheck BMP", "Repeat BMP", "Start IV",
+  //   "HISTORY AND PHYSICAL" (when wink groups them into a run).
+  if (tokens.every(isNonName)) return false;
 
   return true;
 }
