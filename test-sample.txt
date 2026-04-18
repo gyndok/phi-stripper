@@ -1,0 +1,385 @@
+============================================================
+SYNTHETIC CLINICAL SAMPLE — ~2000 words, all data fabricated
+Paste into the left pane of PHI Stripper to test scrubbing.
+============================================================
+
+HISTORY AND PHYSICAL
+Methodist Brookshire Hospital
+1501 Brookshire Boulevard, Houston, TX 77054
+
+Patient: Margaret Eleanor Henshaw
+MRN: 4827391
+DOB: 6/14/1958
+SSN: 342-55-9187
+Account #: 700294518
+Admit Date: 3/18/2024
+Attending: Dr. Richard Alvarado
+Referring: Dr. Priscilla Whitmore
+
+CHIEF COMPLAINT
+Shortness of breath and lower-extremity edema for 5 days.
+
+HISTORY OF PRESENT ILLNESS
+Mrs. Henshaw is a 65-year-old woman with a past medical history of
+hypertension, type 2 diabetes mellitus, chronic kidney disease stage
+3a, and ischemic cardiomyopathy who presents with progressive dyspnea
+on exertion for the past week, worsening over the last 2 days. She
+states she was last seen at her primary care clinic on 3/6/2024 at
+which time her weight was noted to be up 7 pounds from her baseline.
+She reports two-pillow orthopnea, which she does not recall having
+before. Her husband, Thomas Henshaw, brought her to the emergency
+department this morning after she was noted to be short of breath
+walking from the living room to the kitchen. She denies chest pain,
+palpitations, cough, or fevers. She reports no recent travel and no
+sick contacts.
+
+Her medication list at home includes lisinopril 40 mg daily,
+carvedilol 25 mg twice daily, furosemide 40 mg daily, spironolactone
+25 mg daily, metformin 1000 mg twice daily, empagliflozin 10 mg daily,
+and atorvastatin 40 mg nightly. Her husband reports she has missed at
+least three of her furosemide doses in the last week because the bottle
+was empty and the refill had not yet arrived from the mail-order
+pharmacy. She normally follows up with cardiology every 3 months at
+Gulfside Heart Specialists.
+
+PAST MEDICAL HISTORY
+- Hypertension, diagnosed 2004
+- Type 2 diabetes mellitus, diagnosed February 2008
+- Chronic kidney disease, baseline Cr 1.4
+- Ischemic cardiomyopathy with LVEF 30% (echo January 12, 2024)
+- Prior anterior STEMI status post two-vessel PCI on 11-02-2018
+
+PAST SURGICAL HISTORY
+- Cholecystectomy, 1996
+- Left total knee arthroplasty, April 2016
+
+FAMILY HISTORY
+Mother (deceased age 78) — congestive heart failure.
+Father (deceased age 64) — myocardial infarction.
+One daughter, Clarissa Henshaw-Morrow, age 42, healthy.
+
+SOCIAL HISTORY
+Retired teacher. Lives with husband at 4829 Ravenwood Drive, Houston,
+TX 77056. Never smoker. Social alcohol use, approximately two glasses
+of wine weekly. No illicit drug use. Patient can be reached at
+713-555-4102 (home) or 281-555-9944 (cell). Husband's contact cell is
+281-555-7411. Daughter's number is 832-555-0188. Email on file:
+m.henshaw1958@example.com. Fax for clinic records: fax 713-555-9911.
+
+VITALS ON ADMISSION
+BP 168/94, HR 102, RR 24, SpO2 92% on room air, Temp 36.8 C,
+Weight 84.1 kg.
+
+PHYSICAL EXAM
+General: Elderly woman in mild respiratory distress, sitting upright.
+HEENT: Jugular venous distension to the angle of the jaw.
+Cardiac: S1 S2 regular, S3 gallop present, no murmurs.
+Pulmonary: Bibasilar crackles to the mid lung fields.
+Abdomen: Soft, non-tender, no organomegaly.
+Extremities: 2+ pitting edema to the knees bilaterally.
+Neuro: Alert and oriented x3, cranial nerves intact, no focal deficits.
+
+LABS ON ADMISSION (collected 3/18/2024 at 07:42)
+Sodium 134, Potassium 4.8, Chloride 99, Bicarbonate 22, BUN 38,
+Creatinine 1.9 (baseline 1.4), Glucose 174. WBC 8.2, Hgb 11.1,
+Hct 33.8, Platelets 218. BNP 2840. Troponin I 0.04 (normal).
+HbA1c drawn, pending. TSH pending.
+
+IMAGING
+Chest X-ray AP portable, 3/18/2024: Cardiomegaly with pulmonary
+vascular congestion and small bilateral pleural effusions.
+
+ASSESSMENT AND PLAN
+1. Acute decompensated heart failure, likely precipitated by medication
+   non-adherence (missed furosemide). Will admit to telemetry. Start IV
+   furosemide 80 mg IV BID. Strict I/O. Daily weights. Target 1-2 kg
+   net negative per day.
+2. Acute on chronic kidney injury, likely cardiorenal. Avoid
+   nephrotoxins. Recheck BMP in 12 hours.
+3. Hypertension, above goal. Continue home lisinopril and carvedilol.
+4. Type 2 diabetes mellitus. Hold empagliflozin during acute illness.
+   Hold metformin given acute kidney injury. Start sliding scale
+   insulin lispro.
+5. Ischemic cardiomyopathy. Continue carvedilol, lisinopril,
+   atorvastatin. Echo ordered for updated LVEF.
+6. Cardiology consult requested.
+
+Electronically signed: Richard Alvarado, MD, 3/18/2024 10:14
+
+============================================================
+
+PROGRESS NOTE — Hospital Day 2
+Date of service: 3/19/2024
+Provider: Dr. Amelia Park
+
+Overnight course: Patient diuresed approximately 2.4 L. Weight down
+1.8 kg. She reports improved dyspnea and slept through the night in a
+partial recumbent position. She was seen by cardiology (Dr. Marvin
+Chen) overnight at the request of Dr. Alvarado. Their recommendation
+was to continue current diuretic regimen and repeat echocardiogram
+today.
+
+Vitals: BP 142/82, HR 88, RR 18, SpO2 96% on 2 L NC. Weight 82.3 kg.
+
+Labs this AM: Na 136, K 4.4, Cr 1.7 (down from 1.9). BNP repeat 1960.
+HbA1c returned at 8.4%.
+
+The patient's son-in-law, Brandon Morrow, called the unit at
+713-555-3322 to request an update and the nurse referred him to the
+patient directly per policy. Mrs. Henshaw stated she is comfortable
+with family being updated.
+
+PLAN
+- Continue IV furosemide 80 mg BID, reassess in AM
+- Repeat BMP at 18:00
+- Echocardiogram today
+- Diabetes education referral
+- Anticipate transition to oral diuretic in 24-48 hours
+
+Electronically signed: Amelia Park, MD, 3/19/2024 08:58
+
+============================================================
+
+CARDIOLOGY CONSULT NOTE
+Consultant: Marvin Chen, MD
+Gulfside Heart Specialists
+2100 Gulfside Parkway, Suite 400
+Houston, TX 77030
+Phone: (713) 555-0088
+Fax: 713.555.0089
+Portal: https://gulfsideheart.example.com/referrals
+
+Date: 3/18/2024
+
+Seen today at bedside at the request of Dr. Alvarado for management of
+decompensated heart failure in a patient with known ischemic
+cardiomyopathy. Reviewed prior catheterization report from 11/02/2018
+(2-vessel PCI, LAD and RCA). Reviewed January 12, 2024 echo showing
+LVEF 30% with akinetic apex.
+
+Current presentation is consistent with volume overload secondary to
+diuretic non-adherence. I do not believe ischemia is driving this
+episode given the absence of chest pain, normal troponin, and ECG
+unchanged from prior. Would continue aggressive diuresis. Plan to
+optimize guideline-directed medical therapy prior to discharge.
+Dapagliflozin should be considered once acute kidney injury has
+resolved.
+
+Will follow daily. Contact for questions: 713-555-0088 ext. 2214 or
+m.chen@gulfsideheart.example.com.
+
+Electronically signed: Marvin Chen, MD, 3/18/2024 23:47
+
+============================================================
+
+PROGRESS NOTE — Hospital Day 4
+Date: March 21, 2024
+Provider: Dr. Richard Alvarado
+
+Patient has continued to respond well. Net negative fluid balance of
+4.6 L since admission. Weight 79.8 kg, down 4.3 kg from admission.
+Dyspnea at rest resolved. Ambulating in the hallway with physical
+therapy twice daily without oxygen requirement.
+
+Labs this AM: Na 138, K 4.0, Cr 1.4 (back to baseline). BNP 640.
+BUN 28.
+
+Social work met with the patient and Thomas yesterday. The mail-order
+pharmacy refill issue was identified as a failure of the prior
+authorization. Social worker Yolanda Briggs coordinated a same-day
+refill with the local Walgreens at 9200 Brookshire Boulevard, Houston,
+TX 77054 so that medications are in hand prior to discharge.
+
+Diabetes educator Patricia Reyes met with the patient on POD#3 relative
+to admission. Patient demonstrated appropriate insulin technique and
+received a new glucometer.
+
+PLAN
+- Transition to PO furosemide 80 mg BID today
+- Continue remainder of HFrEF regimen
+- Anticipate discharge tomorrow
+- Cardiology follow-up in 2 weeks (Dr. Chen)
+- PCP follow-up (Dr. Whitmore) in 7 days
+
+Electronically signed: Richard Alvarado, MD, 3/21/2024 10:03
+
+============================================================
+
+DISCHARGE SUMMARY
+Discharge date: 3/22/2024
+Attending: Dr. Richard Alvarado
+
+DIAGNOSES
+1. Acute decompensated heart failure with reduced ejection fraction
+2. Acute on chronic kidney injury, resolved
+3. Type 2 diabetes mellitus, uncontrolled (HbA1c 8.4%)
+4. Hypertension
+
+HOSPITAL COURSE
+Mrs. Henshaw was admitted on 3/18/2024 with acute decompensated heart
+failure in the setting of diuretic non-adherence related to a pharmacy
+prior-authorization delay. She was aggressively diuresed with IV
+furosemide and diuresed approximately 4.6 L over 4 days with
+significant symptomatic improvement. Creatinine returned to baseline
+by hospital day 4. Social work intervened to ensure continuity of
+medications at discharge.
+
+DISCHARGE MEDICATIONS
+- Furosemide 80 mg PO BID
+- Lisinopril 40 mg PO daily
+- Carvedilol 25 mg PO BID
+- Spironolactone 25 mg PO daily
+- Atorvastatin 40 mg PO at bedtime
+- Insulin lispro sliding scale (new prescription, see attached)
+- Metformin 1000 mg PO BID (resume 3/24/2024)
+- Empagliflozin 10 mg PO daily (resume 3/24/2024)
+
+FOLLOW-UP
+- Dr. Priscilla Whitmore (PCP), 3/29/2024 at 10:00 AM
+- Dr. Marvin Chen (Cardiology), 4/05/2024 at 14:30
+- Diabetes education call from Patricia Reyes on 3/26/2024
+
+PATIENT INSTRUCTIONS
+Weigh yourself daily. Call our clinic at 713-555-2004 if weight
+increases by 3 pounds in one day or 5 pounds in one week. For
+emergencies, call 911 or present to the emergency department. Our
+after-hours line is (713) 555-2005.
+
+Electronically signed: Richard Alvarado, MD, 3/22/2024 14:18
+
+============================================================
+
+CLINIC FOLLOW-UP NOTE
+Date: 03/29/2024
+Provider: Priscilla Whitmore, MD
+Brookshire Primary Care
+920 Oak Bend Terrace
+Houston, TX 77055
+Phone: 713-555-2100, fax (713) 555-2101
+
+Patient seen today for post-hospitalization follow-up. She is feeling
+well. Weight 79.2 kg, stable since discharge. No orthopnea, no edema.
+BP 128/76, HR 74.
+
+Discussed medication adherence in detail. Patient reports she has set
+up a weekly pillbox and has reminders on her phone. Thomas also helps
+her remember doses. She has not missed a diuretic dose since
+discharge.
+
+Labs drawn today: BMP and HbA1c. Will relay results via portal.
+Patient's MyChart account is registered to m.henshaw1958@example.com.
+She is aware that secure messages take up to 2 business days.
+
+Next primary care visit in 6 weeks. Will coordinate with cardiology
+appointment on April 5, 2024. Instructed patient to call sooner for
+any weight changes.
+
+Electronically signed: Priscilla Whitmore, MD, 3/29/2024 11:20
+
+============================================================
+
+TELEMEDICINE NOTE (added for completeness)
+Date: 4/9/2024
+Provider: Amelia Park, MD
+Virtual visit conducted via https://brookshirehealth.example.org/visit/9f2c
+Server log IP: 10.14.27.88
+
+Patient connected on time. She reports continued improvement, no
+symptoms of fluid overload, and she has been weighing herself each
+morning. Weight today 78.9 kg. She took her 7:30 AM dose of furosemide
+as scheduled. She wanted to know whether she could resume her water
+aerobics class at the YMCA. I encouraged her to return to light
+activity.
+
+On POD#22 from hospital discharge she is doing very well. Will send a
+summary to Dr. Alvarado and Dr. Chen. Patient's preferred contact for
+telehealth remains her cell 281-555-9944.
+
+Electronically signed: Amelia Park, MD, 4/9/2024 10:32
+
+============================================================
+
+LABORATORY REPORT
+Specimen collected: 3/29/2024 08:14
+Accessioned: 3/29/2024 09:02
+Ordering provider: Priscilla Whitmore, MD
+Lab: Brookshire Regional Laboratory, 3300 Science Park Drive,
+Houston, TX 77030. Phone 713-555-3888, fax 713.555.3889.
+Account: Account #550018744.
+Portal: https://labs.brookshireregional.example.com
+
+Comprehensive Metabolic Panel
+- Sodium: 139 mmol/L (reference 135-145)
+- Potassium: 4.1 mmol/L (reference 3.5-5.0)
+- Chloride: 102 mmol/L
+- Bicarbonate: 26 mmol/L
+- BUN: 22 mg/dL (reference 7-20) — slightly elevated
+- Creatinine: 1.4 mg/dL (patient baseline)
+- Glucose: 142 mg/dL (non-fasting)
+- Calcium: 9.3 mg/dL
+- Protein total: 7.1 g/dL
+- Albumin: 3.9 g/dL
+- AST: 22 U/L
+- ALT: 19 U/L
+- Alkaline phosphatase: 74 U/L
+- Bilirubin total: 0.6 mg/dL
+
+Hemoglobin A1c
+- HbA1c: 7.9% — down from 8.4% on 3/18/2024.
+
+Thyroid function
+- TSH: 2.2 mIU/L (within reference range)
+
+Reviewed and reported by: Jonathan Liu, MD, pathologist.
+Contact: jonathan.liu@brookshireregional.example.com.
+
+============================================================
+
+NUTRITION CONSULT NOTE
+Date of service: 3/20/2024
+Provider: Renee Castellano, RD, LD
+Covering for Elena Varghese, RD.
+
+Patient seen bedside during hospital day 3 of admission. Discussion
+focused on a low-sodium DASH-style diet with attention to fluid
+restriction of 1.5 L daily during the acute phase. Patient reports
+typical daily sodium intake at home was estimated to exceed 3 g. We
+reviewed sodium content of her preferred meals (canned soup, bacon,
+deli turkey) and substitutions (fresh salad with homemade vinaigrette,
+baked chicken, unsalted almonds).
+
+The patient and her husband Thomas were receptive. A follow-up
+nutrition telephone visit was scheduled for 4/04/2024 at 10:00 AM. The
+outpatient dietitian will call from 281-555-6601.
+
+Patient provided with printed handouts (DASH diet guide, sample menu,
+medication-food interactions for warfarin — n/a for this patient but
+included in packet). Grocery store resources for Houston, TX 77056
+area were reviewed.
+
+Electronically signed: Renee Castellano, RD, LD, 3/20/2024 15:42
+
+============================================================
+
+CARE MANAGEMENT OUTREACH
+Date: April 2, 2024
+Care manager: Celeste Wong, RN, BSN
+
+Called the patient at 281-555-9944 at 10:14 AM. Patient answered
+promptly, no distress in voice. She reports taking all medications as
+prescribed and no signs of fluid retention. She weighed in this
+morning at 78.7 kg. Her next cardiology visit is 4/5/2024 at 2:30 PM
+with Dr. Chen. She has transportation arranged through her daughter
+Clarissa.
+
+I confirmed the pharmacy prior authorization for furosemide has been
+renewed through 9/30/2024 so the lapse that led to the prior admission
+will not recur. I also emailed the plan to Dr. Whitmore at
+priscilla.whitmore@brookshireprimary.example.com and copied the
+patient's portal.
+
+Next outreach call scheduled for 4/16/2024. If concerns in the
+interim, patient was instructed to call 713-555-2004 or use the after
+hours line (713) 555-2005. End of note.
+
+Electronically signed: Celeste Wong, RN, 4/2/2024 10:31
